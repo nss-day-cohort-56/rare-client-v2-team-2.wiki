@@ -12,7 +12,7 @@ How Has This Been Tested?
  Test B
 
 Checklist:
-[ X] My code follows the style guidelines of this project
-[x ] I have performed a self-review of my own code
-[ x] I have commented my code, particularly in hard-to-understand areas
-[ x] My changes generate no new warnings
+*  [ ] My code follows the style guidelines of this project
+*  [ ] I have performed a self-review of my own code
+*  [ ] I have commented my code, particularly in hard-to-understand areas
+*  [ ] My changes generate no new warnings
